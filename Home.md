@@ -1,1 +1,2 @@
-Welcome to the redmine_issue_evm wiki!
+redmineのチケットを使ってEVMを計測するプラグインです。
+PVを見積もり時間、EVをチケットを完了時の見積もり時間、ACを作業時間として計測します。
