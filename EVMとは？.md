@@ -1,0 +1,1 @@
+http://itpro.nikkeibp.co.jp/article/COLUMN/20051202/225624/
